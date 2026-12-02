@@ -11,8 +11,6 @@ public class BankAccount {
             this.balance = balance;
         } else {
             System.out.println("Balance cannot be negative");
-
-
         }
     }
 }

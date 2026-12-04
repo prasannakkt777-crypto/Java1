@@ -11,7 +11,9 @@ public class sample1 {
         System.out.println("Hello");
         System.out.println("How r u");
         System.out.println("good");
-        System.out.println("pr");
+        System.out.println("sample1");
+        System.out.println("Katraa");
+
 
     }
 }
